@@ -1,0 +1,27 @@
+# === Unity gitignore (основное) ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.pidb.meta
+*.pdb
+*.sln
+*.csproj
+
+# Автогенерируемые файлы
+/[Aa]ssets/Scenes/*.unity.meta
+/[Aa]ssets/Scenes/*.unity
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Если не используешь Git LFS (см. Шаг 4), раскомментируй строки ниже:
+# *.psd
+# *.ai
+# *.png
+# *.jpg
+# *.fbx
